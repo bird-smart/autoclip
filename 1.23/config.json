@@ -1,0 +1,46 @@
+{
+    "paths": {
+        "draft_path": "D:/JianyingPro Drafts",
+        "jian_ying_path": "C:/Program Files/jianying/JianyingPro.exe",
+        "todo_dir": "F:/01SourceCode/12AIClipSourceCode/pyJianYingDraft/autoclip/todo",
+        "doing_dir": "F:/01SourceCode/12AIClipSourceCode/pyJianYingDraft/autoclip/doing",
+        "done_dir": "F:/01SourceCode/12AIClipSourceCode/pyJianYingDraft/autoclip/done",
+        "chrome_path": "C:/Program Files/Google/Chrome/Application/chrome.exe",
+        "background_music": "F:/01SourceCode/12AIClipSourceCode/pyJianYingDraft/autoclip/music"
+    },
+    "publish_settings": {
+        "published_folder": "F:/01SourceCode/12AIClipSourceCode/pyJianYingDraft/autoclip/published",
+        "title_template": "精彩视频{序号} - {日期}",
+        "description_template": "感谢观看，记得点赞关注哦！",
+        "enable_product_hanging": true,
+        "sync_to_toutiao": true,
+        "remote_debugging_port": 9222,
+        "upload_timeout": 300,
+        "page_load_timeout": 30,
+        "publish_count": 3,
+        "max_topics": 3,
+        "max_friends": 2,
+        "random_jitter_minutes": 3
+    },
+    "video_settings": {
+        "random_duration_min": 1.0,
+        "random_duration_max": 20.0,
+        "export_resolution": "RES_1080P",
+        "export_framerate": "FR_30",
+        "hd_width": 1080,
+        "hd_height": 1920,
+        "video_replacement_method": "新视频时长（用目标新视频的时长和播放速度）"
+    },
+    "app_settings": {
+        "app_name": "剪映专业版",
+        "wait_timeout": 3,
+        "retry_count": 3,
+        "retry_interval": 5,
+        "export_wait_timeout": 3,
+        "delete_draft_after_processing": true,
+        "window_size": "1280*800"
+    },
+    "api_settings": {
+        "base_url": "https://www.bird-smart.cn"
+    }
+}
